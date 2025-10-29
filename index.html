@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Havikar - The Flavour of Life</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'sans': ['Open Sans', 'sans-serif'],
+              'serif': ['Playfair Display', 'serif'],
+            },
+            colors: {
+              'hav-orange': {
+                '50': '#fff7ed',
+                '100': '#ffedd5',
+                '200': '#fed7aa',
+                '300': '#fdba74',
+                '400': '#fb923c',
+                '500': '#f97316',
+                '600': '#ea580c',
+                '700': '#c2410c',
+                '800': '#9a3412',
+                '900': '#7c2d12',
+                '950': '#431407',
+              },
+               'hav-cream': '#fdf6e8',
+               'hav-brown': '#5c4033',
+            }
+          }
+        },
+        plugins: [
+            tailwind.plugin(function({ addComponents }) {
+                addComponents({
+                    '.prose': {
+                        '--tw-prose-body': '#5c4033',
+                        '--tw-prose-headings': '#9a3412',
+                        '--tw-prose-lead': '#5c4033',
+                        '--tw-prose-links': '#c2410c',
+                        '--tw-prose-bold': '#5c4033',
+                        '--tw-prose-counters': '#7c2d12',
+                        '--tw-prose-bullets': '#fdba74',
+                        '--tw-prose-hr': '#fed7aa',
+                        '--tw-prose-quotes': '#7c2d12',
+                        '--tw-prose-quote-borders': '#fed7aa',
+                        '--tw-prose-captions': '#9a3412',
+                        '--tw-prose-code': '#5c4033',
+                        '--tw-prose-pre-code': '#ffedd5',
+                        '--tw-prose-pre-bg': '#5c4033',
+                        '--tw-prose-th-borders': '#fed7aa',
+                        '--tw-prose-td-borders': '#ffedd5',
+                    }
+                })
+            })
+        ]
+      }
+    </script>
+    <style>
+      @keyframes slideInUp {
+          from { 
+              opacity: 0;
+              transform: translateY(20px);
+          }
+          to {
+              opacity: 1;
+              transform: translateY(0);
+          }
+      }
+       .animate-slideInUp {
+        animation: slideInUp 0.5s ease-out forwards;
+      }
+      
+      @keyframes slideInDown {
+        from {
+          opacity: 0;
+          transform: translateY(-20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-slideInDown {
+        animation: slideInDown 0.3s ease-out forwards;
+      }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^11.3.19",
+    "@supabase/supabase-js": "https://aistudiocdn.com/@supabase/supabase-js@^2.76.1",
+    "vite": "https://aistudiocdn.com/vite@^7.1.12",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0",
+    "marked": "https://aistudiocdn.com/marked@^16.4.1"
+  }
+}
+</script>
+  <script type="module" crossorigin src="./assets/index-C1PaPZD6.js"></script>
+</head>
+  <body class="bg-hav-cream text-hav-brown font-sans">
+    <div id="root"></div>
+  </body>
+</html>
